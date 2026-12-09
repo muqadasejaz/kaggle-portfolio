@@ -19,7 +19,7 @@
 
 A one-page portfolio of my Kaggle work, in the same black and yellow style as my [main portfolio](https://muqadas-ejaz.vercel.app). It brings together my Kaggle profile, rankings, datasets, notebooks and certificates, with GitHub and Kaggle links for everything.
 
-**Live site:** [muqadas-kaggle.vercel.app](https://muqadas-kaggle.vercel.app) <!-- update once your Vercel address is set -->
+**Live site:** [kaggle-portfolio-Muqadas Ejaz.vercel.app](https://kaggle-portfolio.vercel.app/) <!-- update once your Vercel address is set -->
 
 ---
 
